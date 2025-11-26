@@ -1,0 +1,9 @@
+bcrypt
+sentence-transformers
+faiss-cpu
+numpy
+python-dotenv
+flask
+flask-cors
+flask-limiter
+pymongo
